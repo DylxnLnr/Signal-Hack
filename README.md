@@ -4,7 +4,6 @@ A Watch Dogs-inspired [Kerosene](https://github.com/ACDevkit/Kerosene) addon for
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
 ![Kerosene](https://img.shields.io/badge/Kerosene-addon-orange)
-![Platform](https://img.shields.io/badge/platform-Windows-blue)
 
 ## Features
 
